@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Expense Tracker - Login</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body class="auth-page">
+  <main class="auth-card">
+    <h1>💸 Expense Tracker</h1>
+    <p class="subtitle">Track your spending and see where your money goes.</p>
+
+    <div class="tabs">
+      <button id="tab-login" class="tab active" type="button">Login</button>
+      <button id="tab-signup" class="tab" type="button">Sign up</button>
+    </div>
+
+    <p id="message" class="message" hidden></p>
+
+    <form id="login-form">
+      <label>Email
+        <input type="email" id="login-email" required autocomplete="email">
+      </label>
+      <label>Password
+        <input type="password" id="login-password" required autocomplete="current-password">
+      </label>
+      <button type="submit" class="btn">Login</button>
+    </form>
+
+    <form id="signup-form" hidden>
+      <label>Name
+        <input type="text" id="signup-name" required minlength="2" maxlength="100" autocomplete="name">
+      </label>
+      <label>Email
+        <input type="email" id="signup-email" required autocomplete="email">
+      </label>
+      <label>Password (6 to 72 characters)
+        <input type="password" id="signup-password" required minlength="6" maxlength="72" autocomplete="new-password">
+      </label>
+      <button type="submit" class="btn">Create account</button>
+    </form>
+  </main>
+
+  <script src="/static/auth.js"></script>
+</body>
+</html>
