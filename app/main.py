@@ -42,3 +42,7 @@ def login_page():
 @app.get("/dashboard", include_in_schema=False)
 def dashboard_page():
     return FileResponse(STATIC_DIR / "dashboard.html")
+
+@app.get("/sw.js", include_in_schema=False)
+def service_worker():
+    return FileResponse(STATIC_DIR / "sw.js", media_type="application/javascript")
