@@ -50,3 +50,5 @@ def service_worker():
 @app.get("/.well-known/assetlinks.json", include_in_schema=False)
 def asset_links():
     return FileResponse(STATIC_DIR / "assetlinks.json", media_type="application/json")
+
+
