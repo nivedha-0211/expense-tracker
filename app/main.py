@@ -46,3 +46,7 @@ def dashboard_page():
 @app.get("/sw.js", include_in_schema=False)
 def service_worker():
     return FileResponse(STATIC_DIR / "sw.js", media_type="application/javascript")
+
+@app.get("/.well-known/assetlinks.json", include_in_schema=False)
+def asset_links():
+    return FileResponse(STATIC_DIR / "assetlinks.json", media_type="application/json")

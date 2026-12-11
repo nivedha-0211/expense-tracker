@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.nivedha.expensetracker",
+        "sha256_cert_fingerprints": ["37:56:42:4C:27:E4:27:70:55:E0:D1:5F:AD:2D:40:5E:79:9F:99:6F:9B:6E:1F:2C:1A:78:BC:17:11:07:15:7C"]
+      }
+    }]
